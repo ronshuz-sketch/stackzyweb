@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Stackzy | Let's Build Your Product</title>
+    <meta name="description" content="Get in touch with Stackzy. Free consultation to discuss your project. No sales pitch, just honest technical guidance.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">STACKZY</a>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="services.html">Services</a></li>
+                <li><a href="process.html">Process</a></li>
+                <li><a href="case-studies.html">Case Studies</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a class="cta-button active" href="contact.html">Get Started</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <div class="section-label">Get In Touch</div>
+                <h1>Let's Build<br>Something Great</h1>
+                <p class="page-subtitle">
+                    Book a free 30-minute consultation. No sales pitch—just honest technical guidance 
+                    on whether we're the right fit for your project.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Options -->
+    <section class="contact-options">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card primary-contact">
+                    <div class="contact-icon">✉️</div>
+                    <h3>Email Us</h3>
+                    <p>Best for detailed project inquiries</p>
+                    <a href="/cdn-cgi/l/email-protection#523a373e3e3d122126333139282b7c3b3d" class="contact-link"><span class="__cf_email__" data-cfemail="6f070a0303002f1c1b0e0c041516410600">[email&#160;protected]</span></a>
+                    <div class="contact-note">Response within 24 hours</div>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">📅</div>
+                    <h3>Schedule a Call</h3>
+                    <p>30-minute discovery session</p>
+                    <a href="#" class="contact-link">Book on Calendly</a>
+                    <div class="contact-note">Available Mon-Fri, 9 AM - 6 PM EST</div>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">💼</div>
+                    <h3>LinkedIn</h3>
+                    <p>Connect professionally</p>
+                    <a href="#" class="contact-link">Follow us on LinkedIn</a>
+                    <div class="contact-note">Company updates & insights</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-wrapper">
+                <div class="form-content">
+                    <h2>Quick Contact Form</h2>
+                    <p>Fill this out and we'll get back to you within 24 hours with next steps.</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="john@startup.com">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="company">Company Name</label>
+                                <input type="text" id="company" name="company" placeholder="Your Startup Inc.">
+                            </div>
+                            <div class="form-group">
+                                <label for="budget">Project Budget *</label>
+                                <select id="budget" name="budget" required>
+                                    <option value="">Select budget range</option>
+                                    <option value="15-25k">$15,000 - $25,000</option>
+                                    <option value="25-35k">$25,000 - $35,000</option>
+                                    <option value="35-50k">$35,000 - $50,000</option>
+                                    <option value="50k+">$50,000+</option>
+                                    <option value="monthly">Monthly Retainer ($3k-7k/mo)</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Interested In *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service</option>
+                                <option value="mvp">MVP Development</option>
+                                <option value="dedicated">Dedicated Developer</option>
+                                <option value="leadership">Technical Leadership</option>
+                                <option value="custom">Custom Project</option>
+                                <option value="unsure">Not Sure Yet</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="timeline">When do you need to launch? *</label>
+                            <select id="timeline" name="timeline" required>
+                                <option value="">Select timeline</option>
+                                <option value="asap">ASAP (4-6 weeks)</option>
+                                <option value="2months">In 2-3 months</option>
+                                <option value="3months">In 3-6 months</option>
+                                <option value="flexible">Flexible / Exploring options</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Tell us about your project *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="What are you building? What problems are you solving? Who are your users?"></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter">Send me occasional updates about Stackzy (no spam, unsubscribe anytime)</label>
+                        </div>
+                        
+                        <button type="submit" class="button-primary full-width">Send Message</button>
+                        
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+                
+                <div class="form-sidebar">
+                    <div class="info-box">
+                        <h4>What Happens Next?</h4>
+                        <ol class="next-steps-list">
+                            <li>
+                                <strong>We Review (24 hours)</strong>
+                                <p>We'll review your project details and respond within 1 business day</p>
+                            </li>
+                            <li>
+                                <strong>Discovery Call (30 min)</strong>
+                                <p>Free consultation to understand your needs, goals, and timeline</p>
+                            </li>
+                            <li>
+                                <strong>Custom Proposal (48 hours)</strong>
+                                <p>Detailed scope, timeline, team composition, and fixed pricing</p>
+                            </li>
+                            <li>
+                                <strong>Start Building (1 week)</strong>
+                                <p>Once approved, we kickoff within a week and start your first sprint</p>
+                            </li>
+                        </ol>
+                    </div>
+                    
+                    <div class="info-box">
+                        <h4>Common Questions</h4>
+                        <div class="faq-item">
+                            <strong>Do you offer free consultations?</strong>
+                            <p>Yes! 30-minute discovery calls are completely free with no obligation.</p>
+                        </div>
+                        <div class="faq-item">
+                            <strong>What if I'm not sure what I need?</strong>
+                            <p>That's normal! We'll help you figure out the right approach during the call.</p>
+                        </div>
+                        <div class="faq-item">
+                            <strong>Do you work with non-technical founders?</strong>
+                            <p>Absolutely. Many of our clients are non-technical and we guide them through everything.</p>
+                        </div>
+                        <div class="faq-item">
+                            <strong>What's your minimum project size?</strong>
+                            <p>$15,000 for MVP development, $3,500/month for dedicated developers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="center-title">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-card">
+                    <h3>How do payments work?</h3>
+                    <p>
+                        For MVP projects: 50% upfront, 25% at midpoint, 25% on completion. 
+                        For dedicated developers: Monthly billing, paid at start of each month.
+                    </p>
+                </div>
+                <div class="faq-card">
+                    <h3>Can I see your developers before hiring?</h3>
+                    <p>
+                        Yes! For dedicated developer engagements, we'll introduce you to 2-3 candidates 
+                        and you pick who you want to work with.
+                    </p>
+                </div>
+                <div class="faq-card">
+                    <h3>What if I'm not happy with the work?</h3>
+                    <p>
+                        We offer unlimited revisions during development. If you're still not satisfied, 
+                        we'll replace the developer or refund your unused hours. Your success is our priority.
+                    </p>
+                </div>
+                <div class="faq-card">
+                    <h3>Do you sign NDAs?</h3>
+                    <p>
+                        Absolutely. We sign NDAs and IP assignment agreements before any project discussion. 
+                        Your idea and code belong to you, always.
+                    </p>
+                </div>
+                <div class="faq-card">
+                    <h3>What time zones do you work in?</h3>
+                    <p>
+                        Our team works India time (IST) but we ensure 4-6 hours of overlap with US time zones 
+                        for meetings and urgent communication.
+                    </p>
+                </div>
+                <div class="faq-card">
+                    <h3>Can you help us raise funding?</h3>
+                    <p>
+                        While we're not VCs, we can prepare your technical due diligence materials, 
+                        help with pitch deck technical slides, and provide technical credibility.
+                    </p>
+                </div>
+                <div class="faq-card">
+                    <h3>Do you work with funded startups only?</h3>
+                    <p>
+                        No! We work with bootstrapped founders, pre-seed startups, and funded companies alike. 
+                        What matters is your commitment to building something great.
+                    </p>
+                </div>
+                <div class="faq-card">
+                    <h3>What if our project takes longer?</h3>
+                    <p>
+                        We provide accurate estimates upfront. If scope increases, we discuss and agree on 
+                        additional timeline/cost before proceeding. No surprises.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Ready to Get Started?</h2>
+                <p>
+                    The best time to start building is now. Let's turn your idea into a real product 
+                    that users love and investors notice.
+                </p>
+                <div class="cta-buttons">
+                    <a href="/cdn-cgi/l/email-protection#462e232a2a2906353227252d3c3f682f29" class="button-primary">Email: <span class="__cf_email__" data-cfemail="f29a979e9e9db28186939199888bdc9b9d">[email&#160;protected]</span></a>
+                    <a href="#contactForm" class="button-secondary">Fill Contact Form</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">STACKZY</div>
+                    <p class="footer-desc">
+                        Premium development agency powered by IIT engineers. Building production-ready software for US startups with complete accountability.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#mvp">MVP Development</a></li>
+                        <li><a href="services.html#dedicated">Dedicated Teams</a></li>
+                        <li><a href="services.html#leadership">Tech Leadership</a></li>
+                        <li><a href="services.html#custom">Custom Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="process.html">How We Work</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="/cdn-cgi/l/email-protection#d2bab7bebebd92a1a6b3b1b9a8abfcbbbd"><span class="__cf_email__" data-cfemail="5038353c3c3f10232431333b2a297e393f">[email&#160;protected]</span></a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">Twitter</a></li>
+                    </ul>
+                </div>
+            </
